@@ -1,0 +1,48 @@
+Product Management REST API
+
+A Spring Boot RESTful API for managing products. The API supports CRUD operations, validation, and persistence using a relational database (MySQL)
+=======================================================================================================================================
+
+Features
+
+1. CRUD operations for Product resource
+
+2. Field validation using Jakarta Bean Validation
+
+3. Central exception handling with @RestControllerAdvice
+
+4. MySQL/PostgreSQL database persistence using JPA.
+
+==============================================================================================
+
+Project Setup
+
+Clone the repository: 
+
+Database Configuration: 
+
+spring.application.name=sarvika-products
+spring.datasource.url=jdbc:mysql://localhost:3306/product_db
+spring.datasource.username=root
+spring.datasource.password=root
+spring.jpa.hibernate.ddl-auto=update
+server.port=8090
+
+============================================================================================
+
+API Endpoints:
+
+GET		->	http://localhost:8090/sarvika/products	- Get all products
+GET		->  http://localhost:8090/sarvika/products/1	-Get product by ID
+POST	->	http://localhost:8090/sarvika/products	-add a new product
+PUT		->  http://localhost:8090/sarvika/products	-Update a product
+DELETE	->  http://localhost:8090/sarvika/products/1	-Delete a product
+ 
+======================================================================================
+
+Validation:
+
+name : it should not be blank
+price: it should not be null
+
+
